@@ -27,17 +27,17 @@ I build payments infrastructure, EVM tooling, and Expo modules — mostly in Rus
 ### Pull requests
 
 <!-- prs starts -->
+[ViFiLabs/protocol#463](https://github.com/ViFiLabs/protocol/pull/463) fix(ssamm): admit only the core's factory as the initializer of a h… — merged 2026-12-07
+
+[ViFiLabs/protocol#462](https://github.com/ViFiLabs/protocol/pull/462) test(core): bring the nightly fuzz harnesses in line with the capac… — merged 2026-12-07
+
+[ViFiLabs/protocol#435](https://github.com/ViFiLabs/protocol/pull/435) ci: run the via_ir gates as three LARGE shards — merged 2026-12-05
+
 [strata-lab/lineup#66](https://github.com/strata-lab/lineup/pull/66) fix: schedule guides in the user's timezone with rentals, back-to-b… — merged 2026-11-26
 
 [strata-lab/lineup#65](https://github.com/strata-lab/lineup/pull/65) feat: wire firebase web config, app hosting cors, and deploy trigger — merged 2026-11-26
 
 [strata-lab/lineup#64](https://github.com/strata-lab/lineup/pull/64) fix(api): serve health check at /health — merged 2026-11-25
-
-[shottah/quizroom#1](https://github.com/shottah/quizroom/pull/1) docs: add demo GIFs and a progress screenshot to the README — merged 2026-11-20
-
-[shottah/shottah#1](https://github.com/shottah/shottah/pull/1) Add a nagare koi river of the past year — merged 2026-11-11
-
-[shottah/tracer#9](https://github.com/shottah/tracer/pull/9) feat(example): SEO metadata, robots, sitemap and share cards — merged 2026-09-27
 <!-- prs ends -->
 
 </td></tr></table>
